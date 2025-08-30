@@ -1,0 +1,41 @@
+.content{
+    max-width: 1300px;
+    font-family:'Arial Narrow', Arial, sans-serif;
+    padding: 80px 88px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+#vermelho{
+    color: #E1624F;
+    margin-bottom: 8px;
+    }
+h1{
+    margin-top: 8px;
+    margin-bottom: 40px;
+}
+#description{
+    margin-top: 24px;
+    margin-bottom: 44px;
+    font-style: italic;
+    text-align: center;
+}
+#vermelho2{
+    margin-top: 64px;
+    color: #E1624F;
+}
+h2{
+    margin-top: 2px;
+    margin-bottom: 8px;
+}
+h3{
+    margin-top: 20px;
+}
+
+
+
+#final{
+    text-align: center;
+}
+
+
